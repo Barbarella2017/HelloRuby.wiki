@@ -1,3 +1,8 @@
+Intro: https://vorarlberg.digital/digitize-your-kid-with-ruby-89404fb8660
+https://vorarlberg.digital/woooow-i-am-coding-already-546ba6a71ef3
+
+Help: https://code.org/curriculum/course1/1/Teacher#GetStarted
+
 Topic: to learn what is computer (! computers are everywhere), how computer works - though algorithms. 
 
 Outcomes: I can identify computer, I know what is algorithm, I can make simple algorithms.
