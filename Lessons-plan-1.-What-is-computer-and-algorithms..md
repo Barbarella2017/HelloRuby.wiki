@@ -1,0 +1,29 @@
+Topic: to learn what is computer (! computers are everywhere), how computer works - though algorithms. 
+
+Outcomes: I can identify computer, I know what is algorithm, I can make simple algorithms.
+
+Timing: 
+1. to get know kids (?? how, one issue) 5 min
+2. what is computer, where we can find them? 10 min (??have to be small game)
+3. how computer works ? what is alogorithms? 5 min
+4. game - make algorithm for clean your theeth. 15-20 min
+____
+extra game: remote control or dance algorithm (show a dance and ask pupils to make algorithms from it)
+
+Challenge: 
+
+Resorces: 
+
+
+
+Part 1. TO get know kids - small aktivity to know kids
+
+_____empty now_______
+
+Part 2. where computers are
+small explanation what is comuter (from video of Linda, youtube) small aktivity - showing the cards where is computer, where not. Example, car, smartphone, fridge, horse, 
+
+Part 3. 
+how computer works, explanation what algorithms are. 
+
+ 
