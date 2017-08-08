@@ -1,7 +1,4 @@
-Intro: https://vorarlberg.digital/digitize-your-kid-with-ruby-89404fb8660
-https://vorarlberg.digital/woooow-i-am-coding-already-546ba6a71ef3
 
-Help: https://code.org/curriculum/course1/1/Teacher#GetStarted
 
 Topic: to learn what is computer (! computers are everywhere), how computer works - though algorithms. 
 
@@ -32,3 +29,9 @@ Part 3.
 how computer works, explanation what algorithms are. 
 
  
+Usable Links:
+
+Help: https://code.org/curriculum/course1/1/Teacher#GetStarted
+
+Intro: https://vorarlberg.digital/digitize-your-kid-with-ruby-89404fb8660
+https://vorarlberg.digital/woooow-i-am-coding-already-546ba6a71ef3
