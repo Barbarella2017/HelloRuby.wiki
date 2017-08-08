@@ -20,7 +20,7 @@ Resorces: cards with "computer/no computer", big sheets of paper, pens,
 
 Part 1. TO get know kids - small aktivity to know kids
 
-_____empty now_______
+_____need to be clarify_______
 
 Part 2. where computers are
 small explanation what is comuter (from video of Linda, [Hello Ruby YouTube]) small aktivity - showing the cards where is computer, where not. Example, car, smartphone, fridge, horse, etc.  
