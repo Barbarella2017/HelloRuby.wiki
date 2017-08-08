@@ -32,6 +32,7 @@ how computer works, explanation what algorithms are. Game: like brainstorming to
 Usable Links:
 
 Help: https://code.org/curriculum/course1/1/Teacher#GetStarted
+HelloRuby youtube https://www.youtube.com/watch?v=9lVKcTNVD1Q&t=1s - what is computer
 
 Intro: https://vorarlberg.digital/digitize-your-kid-with-ruby-89404fb8660
 https://vorarlberg.digital/woooow-i-am-coding-already-546ba6a71ef3
